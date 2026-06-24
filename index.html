@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Welcome</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box}
+body {
+  background: black;
+  color: #ff0000;
+  font-family: 'Courier New', monospace;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  animation: flicker 0.2s infinite;
+}
+@keyframes flicker {
+ 0% {opacity: 1}
+ 50% {opacity: 0.8}
+ 100% {opacity: 1}
+.box {
+  text-align: center;
+  border: 2px solid #ff0000;
+  padding: 40px;
+  box-shadow: 0 0 30px #ff0000;
+  animation: glitch 2s infinite;
+}
+@keyframes glitch {
+ 0% {text-shadow: 2px 0 red}
+ 50% {text-shadow: -2px 0 cyan}
+ 100% {text-shadow: 2px 0 red}
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>خوش آمدید</h1>
+  <p> به سایت شخصی من نایت لورد سیاوش</p>
+</div>
+</body>
+</html>
